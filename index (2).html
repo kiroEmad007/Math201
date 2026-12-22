@@ -113,7 +113,7 @@
           </div>
           <div class="hidden sm:block leading-tight">
             <h1 class="text-sm font-bold text-slate-900 dark:text-white tracking-tight">MATH201 Master Hub</h1>
-            <p class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Merged Edition &bull; 52 MCQs</p>
+            <p class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Merged Edition &bull; 42 MCQs</p>
           </div>
         </div>
 
@@ -186,7 +186,7 @@
         <div class="relative z-10 max-w-3xl">
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-white/15 text-blue-100 backdrop-blur-sm border border-white/10">
             <i data-lucide="layers" class="w-3.5 h-3.5"></i>
-            Merged Master Bank &bull; 52 Deduplicated MCQs
+            Merged Master Bank &bull; 42 Deduplicated MCQs
           </span>
           <h2 class="mt-3 text-2xl sm:text-4xl font-extrabold tracking-tight">MATH201 Master Study Hub</h2>
           <p class="mt-2 text-blue-100/90 text-sm sm:text-base max-w-2xl">
@@ -205,7 +205,7 @@
           </div>
           <div class="mt-6 flex flex-wrap gap-3">
             <button onclick="switchView('bank')" class="px-4 py-2.5 rounded-xl bg-white text-academic-800 font-semibold text-sm hover:bg-blue-50 transition-colors flex items-center gap-2 shadow-sm">
-              <i data-lucide="database" class="w-4 h-4"></i> Browse Full Bank (52)
+              <i data-lucide="database" class="w-4 h-4"></i> Browse Full Bank (42)
             </button>
             <button onclick="switchView('exam')" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/20 font-semibold text-sm transition-colors flex items-center gap-2">
               <i data-lucide="timer" class="w-4 h-4"></i> Launch Final Exam (25)
@@ -248,9 +248,9 @@
         <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between">
           <div class="relative flex-1">
             <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
-            <input id="bank-search" type="text" oninput="renderFullBank()" placeholder="Search questions, formulas, topics (e.g., Green, Envelope, Polar)..." class="w-full pl-9 pr-3 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-academic-500" />
+            <input id="bank-search" type="text" oninput="renderFullBank()" placeholder="Search questions, formulas, topics (e.g., Green, Lagrange, Polar)..." class="w-full pl-9 pr-3 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-academic-500" />
           </div>
-          <div id="bank-result-count" class="text-xs font-semibold text-slate-500 dark:text-slate-400 whitespace-nowrap px-2">Showing 52 of 52 questions</div>
+          <div id="bank-result-count" class="text-xs font-semibold text-slate-500 dark:text-slate-400 whitespace-nowrap px-2">Showing 42 of 42 questions</div>
         </div>
 
         <!-- Module Filter Pills -->
@@ -289,7 +289,7 @@
           <select id="exam-form-select" onchange="onExamConfigChange()" class="px-3 py-2 rounded-xl text-sm font-medium bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-academic-500">
             <option value="A">Form A (Balanced Core)</option>
             <option value="B">Form B (Lecture + Bank Mix)</option>
-            <option value="R">Random Mix (25 of 52)</option>
+            <option value="R">Random Mix (25 of 42)</option>
           </select>
 
           <div class="inline-flex rounded-xl p-1 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
@@ -364,8 +364,6 @@
         title: 'Applications of Partial Derivatives',
         summary: [
           'Tangent plane to $F(x,y,z) = 0$ at $P_0$: $\\nabla F(P_0) \\cdot (\\mathbf{r} - \\mathbf{r}_0) = 0$.',
-          'Envelope of $F(x,y,c) = 0$: eliminate $c$ from $F = 0$ and $\\frac{\\partial F}{\\partial c} = 0$.',
-          'Leibniz Rule (fixed limits): $\\frac{d}{d\\alpha}\\int_a^b f(x,\\alpha)\\,dx = \\int_a^b \\frac{\\partial f}{\\partial \\alpha}\\,dx$.',
           'Extrema test: $D = f_{xx}f_{yy} - (f_{xy})^2$. Lagrange Multipliers: solve $\\nabla f = \\lambda \\nabla g$ with $g = c$.'
         ]
       },
@@ -380,10 +378,9 @@
       },
       M4: {
         id: 'M4',
-        title: 'Triple Integrals & Lamina Applications',
+        title: 'Triple Integrals & Moments of Inertia',
         summary: [
-          'Cylindrical: $dV = r\\,dz\\,dr\\,d\\theta$. Spherical: $dV = \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$.',
-          'Mass of planar lamina: $M = \\iint_D \\rho(x,y)\\,dA$.',
+          'Cylindrical: $dV = r\\,dz\\,dr\\,d\\theta$.',
           'Moments of inertia: $I_x = \\iint_D y^2\\rho\\,dA$, $I_y = \\iint_D x^2\\rho\\,dA$, $I_0 = I_x + I_y$.'
         ]
       },
@@ -399,7 +396,7 @@
     };
 
     // ---------------------------------------------------------
-    // 2. MASTER MERGED BANK (52 DEDUPLICATED MCQs)
+    // 2. MASTER MERGED BANK (42 DEDUPLICATED MCQs)
     // source: 'lecture' | 'bank' | 'ai'
     // ---------------------------------------------------------
     const QUESTIONS = [
@@ -555,142 +552,8 @@
           'Maximum rate of change $= \\|\\nabla f\\| = \\sqrt{1^2 + (-2)^2 + 3^2} = \\sqrt{14}$.'
         ]
       },
-      {
-        id: 2, module: 'M1', source: 'bank',
-        text: 'Find the second mixed partial derivative <span class="math">f<sub>xy</sub>(x,y)</span> of <span class="math">f(x,y) = e<sup>x²y</sup></span>.',
-        options: [
-          '<span class="math">2x e<sup>x²y</sup></span>',
-          '<span class="math">2x(1 + x²y) e<sup>x²y</sup></span>',
-          '<span class="math">2xy e<sup>x²y</sup></span>',
-          '<span class="math">(2x + x³y) e<sup>x²y</sup></span>'
-        ],
-        correct: 1,
-        feedback: 'First f<sub>x</sub> = 2xy e^(x²y). Then apply the product rule w.r.t. y to get 2x(1 + x²y)e^(x²y).',
-        steps: [
-          '<span class="math">f<sub>x</sub> = 2xy e<sup>x²y</sup></span>.',
-          'Differentiate w.r.t. <span class="math">y</span> (product rule): <span class="math">2x · e<sup>x²y</sup> + 2xy · (x² e<sup>x²y</sup>)</span>.',
-          'Factor: <span class="math">2x(1 + x²y) e<sup>x²y</sup></span>.'
-        ]
-      },
-      {
-        id: 3, module: 'M1', source: 'bank',
-        text: 'Given <span class="math">z = x² + y²</span> with <span class="math">x = r cos θ</span> and <span class="math">y = r sin θ</span>, find <span class="math">∂z/∂r</span> using the Chain Rule.',
-        options: [
-          '<span class="math">r</span>',
-          '<span class="math">2r</span>',
-          '<span class="math">2r(cos θ + sin θ)</span>',
-          '<span class="math">0</span>'
-        ],
-        correct: 1,
-        feedback: '∂z/∂r = 2x cos θ + 2y sin θ = 2r cos²θ + 2r sin²θ = 2r.',
-        steps: [
-          '<span class="math">∂z/∂r = (∂z/∂x)(∂x/∂r) + (∂z/∂y)(∂y/∂r)</span>.',
-          '<span class="math">= (2x)(cos θ) + (2y)(sin θ) = 2r cos²θ + 2r sin²θ = 2r</span>.'
-        ]
-      },
-      {
-        id: 4, module: 'M1', source: 'bank',
-        text: 'For the sphere <span class="math">x² + y² + z² = 9</span>, find <span class="math">∂z/∂x</span> by implicit differentiation.',
-        options: [
-          '<span class="math">x / z</span>',
-          '<span class="math">−x / z</span>',
-          '<span class="math">−z / x</span>',
-          '<span class="math">−y / z</span>'
-        ],
-        correct: 1,
-        feedback: 'Differentiating w.r.t. x gives 2x + 2z(∂z/∂x) = 0, so ∂z/∂x = −x/z.',
-        steps: [
-          'Differentiate <span class="math">x² + y² + z² = 9</span> w.r.t. <span class="math">x</span>: <span class="math">2x + 0 + 2z(∂z/∂x) = 0</span>.',
-          'Solve for <span class="math">∂z/∂x</span>: <span class="math">∂z/∂x = −x/z</span>.'
-        ]
-      },
-      {
-        id: 5, module: 'M1', source: 'bank',
-        text: 'Find the total differential <span class="math">dz</span> of <span class="math">z = x²y</span> at <span class="math">(1, 2)</span> with <span class="math">dx = 0.02</span> and <span class="math">dy = −0.01</span>.',
-        options: [
-          '<span class="math">0.07</span>',
-          '<span class="math">0.09</span>',
-          '<span class="math">0.05</span>',
-          '<span class="math">−0.07</span>'
-        ],
-        correct: 0,
-        feedback: 'dz = (2xy)dx + (x²)dy = 4(0.02) + 1(−0.01) = 0.08 − 0.01 = 0.07.',
-        steps: [
-          'Compute partials: <span class="math">z<sub>x</sub> = 2xy</span>, <span class="math">z<sub>y</sub> = x²</span>.',
-          'At <span class="math">(1, 2)</span>: <span class="math">z<sub>x</sub> = 4</span>, <span class="math">z<sub>y</sub> = 1</span>.',
-          '<span class="math">dz = 4(0.02) + 1(−0.01) = 0.07</span>.'
-        ]
-      },
-      {
-        id: 6, module: 'M1', source: 'bank',
-        text: 'Find the directional derivative of <span class="math">f(x,y) = x²y</span> at <span class="math">(1, 2)</span> in the direction of <span class="math">v = ⟨3, 4⟩</span>.',
-        options: [
-          '<span class="math">16</span>',
-          '<span class="math">16/5</span>',
-          '<span class="math">14/5</span>',
-          '<span class="math">8/5</span>'
-        ],
-        correct: 1,
-        feedback: 'Normalize v first: u = ⟨3/5, 4/5⟩. Then ∇f(1,2) · u = ⟨4, 1⟩ · ⟨3/5, 4/5⟩ = 16/5.',
-        steps: [
-          '<span class="math">∇f(x,y) = ⟨2xy, x²⟩ ⇒ ∇f(1,2) = ⟨4, 1⟩</span>.',
-          'Unit vector: <span class="math">u = ⟨3,4⟩ / √(9+16) = ⟨3/5, 4/5⟩</span>.',
-          '<span class="math">D<sub>u</sub>f = 4(3/5) + 1(4/5) = 16/5</span>.'
-        ]
-      },
-      {
-        id: 7, module: 'M1', source: 'ai',
-        text: 'Let <span class="math">w = ln(x² + y² + z²)</span> where <span class="math">x = t, y = t², z = e<sup>t</sup></span>. Find <span class="math">dw/dt</span> at <span class="math">t = 0</span>.',
-        options: [
-          '<span class="math">1</span>',
-          '<span class="math">2</span>',
-          '<span class="math">0</span>',
-          '<span class="math">3</span>'
-        ],
-        correct: 1,
-        feedback: 'At t = 0: (x,y,z) = (0,0,1), (x′,y′,z′) = (1,0,1). So dw/dt = 2(0·1 + 0·0 + 1·1)/(0+0+1) = 2.',
-        steps: [
-          'By Chain Rule: <span class="math">dw/dt = (2x x′ + 2y y′ + 2z z′) / (x² + y² + z²)</span>.',
-          'At <span class="math">t = 0</span>: <span class="math">x = 0, y = 0, z = 1</span> and <span class="math">x′ = 1, y′ = 0, z′ = 1</span>.',
-          '<span class="math">dw/dt = 2(1) / 1 = 2</span>.'
-        ]
-      },
-      {
-        id: 8, module: 'M1', source: 'ai',
-        text: 'Find all real constants <span class="math">k</span> such that <span class="math">u(x,y) = e<sup>kx</sup> sin(2y)</span> is harmonic (<span class="math">u<sub>xx</sub> + u<sub>yy</sub> = 0</span>).',
-        options: [
-          '<span class="math">k = ±2</span>',
-          '<span class="math">k = ±4</span>',
-          '<span class="math">k = 2</span> only',
-          '<span class="math">k = ±√2</span>'
-        ],
-        correct: 0,
-        feedback: 'u<sub>xx</sub> = k²u and u<sub>yy</sub> = −4u. Setting (k² − 4)u = 0 gives k = ±2.',
-        steps: [
-          '<span class="math">u<sub>xx</sub> = k² e<sup>kx</sup> sin(2y)</span>.',
-          '<span class="math">u<sub>yy</sub> = −4 e<sup>kx</sup> sin(2y)</span>.',
-          '<span class="math">u<sub>xx</sub> + u<sub>yy</sub> = (k² − 4) e<sup>kx</sup> sin(2y) = 0 ⇒ k² = 4 ⇒ k = ±2</span>.'
-        ]
-      },
-      {
-        id: 9, module: 'M1', source: 'ai',
-        text: 'Find the maximum rate of change of <span class="math">f(x,y,z) = xy²z³</span> at the point <span class="math">(1, −1, 1)</span>.',
-        options: [
-          '<span class="math">√14</span>',
-          '<span class="math">√13</span>',
-          '<span class="math">6</span>',
-          '<span class="math">√10</span>'
-        ],
-        correct: 0,
-        feedback: '∇f(1,−1,1) = ⟨1, −2, 3⟩, so the maximum rate of change is ‖∇f‖ = √(1 + 4 + 9) = √14.',
-        steps: [
-          '<span class="math">∇f = ⟨y²z³, 2xyz³, 3xy²z²⟩</span>.',
-          'At <span class="math">(1, −1, 1)</span>: <span class="math">∇f = ⟨1, −2, 3⟩</span>.',
-          'Maximum rate of change = <span class="math">‖∇f‖ = √(1² + (−2)² + 3²) = √14</span>.'
-        ]
-      },
 
-      // ==================== M2 (15 Qs: 12 lecture, 3 ai) ====================
+      // ==================== M2 (9 Qs: 7 lecture, 0 bank, 2 ai) ====================
       {
         id: 10, module: 'M2', source: 'lecture',
         text: 'Find the equation of the tangent plane to the sphere <span class="math">x² + y² + z² = 30</span> at <span class="math">(1, −2, 5)</span>.',
@@ -740,90 +603,6 @@
           '<span class="math">z₀ = ln(−2 + 3) = 0</span>.',
           '<span class="math">f<sub>x</sub> = 2/(2x+y) = 2</span>, <span class="math">f<sub>y</sub> = 1/(2x+y) = 1</span>.',
           'Tangent plane: <span class="math">z = 2(x + 1) + 1(y − 3) = 2x + y − 1</span>.'
-        ]
-      },
-      {
-        id: 13, module: 'M2', source: 'lecture',
-        text: 'Find the envelope of the one-parameter family <span class="math">y = 2ax − a²y</span> (<span class="math">a</span> is the parameter).',
-        options: [
-          '<span class="math">y = ±x</span>',
-          '<span class="math">y² = 4x</span>',
-          '<span class="math">x² + y² = 1</span>',
-          '<span class="math">y = ±2x</span>'
-        ],
-        correct: 0,
-        feedback: '∂F/∂a = 2x − 2ay = 0 ⇒ a = x/y; substituting back gives y² = x², i.e., y = ±x.',
-        steps: [
-          'Rewrite as <span class="math">F(x,y,a) = a²y − 2ax + y = 0</span>.',
-          '<span class="math">∂F/∂a = 2ay − 2x = 0 ⇒ a = x/y</span>.',
-          'Substitute into <span class="math">F = 0</span>: <span class="math">−x²/y + y = 0 ⇒ y² = x² ⇒ y = ±x</span>.'
-        ]
-      },
-      {
-        id: 14, module: 'M2', source: 'lecture',
-        text: 'Find the envelope of the family of lines <span class="math">x cos α + y sin α = c</span> (parameter <span class="math">α</span>, <span class="math">c &gt; 0</span>).',
-        options: [
-          '<span class="math">x² − y² = c²</span>',
-          '<span class="math">x² + y² = c²</span>',
-          '<span class="math">x + y = c</span>',
-          '<span class="math">x² + y² = 2c²</span>'
-        ],
-        correct: 1,
-        feedback: 'Square and add F = 0 and ∂F/∂α = 0 to eliminate α, giving the circle x² + y² = c².',
-        steps: [
-          '(1) <span class="math">x cos α + y sin α = c</span>.',
-          '(2) <span class="math">∂F/∂α = −x sin α + y cos α = 0</span>.',
-          'Square and add (1) and (2): <span class="math">x² + y² = c²</span>.'
-        ]
-      },
-      {
-        id: 15, module: 'M2', source: 'lecture',
-        text: 'Find the envelope of the family of parabolas <span class="math">y = x tan α − x² sec² α</span> (parameter <span class="math">α</span>).',
-        options: [
-          '<span class="math">4y = 1 − 4x²</span>',
-          '<span class="math">y = 1 − x²</span>',
-          '<span class="math">4y = 1 + 4x²</span>',
-          '<span class="math">y = 4x² − 1</span>'
-        ],
-        correct: 0,
-        feedback: 'Use sec²α = 1 + tan²α, let m = tan α: y = mx − x²(1+m²). Setting ∂/∂m = 0 gives m = 1/(2x), yielding 4y = 1 − 4x².',
-        steps: [
-          'Substitute <span class="math">sec²α = 1 + m²</span> where <span class="math">m = tan α</span>: <span class="math">y = mx − x² − m²x²</span>.',
-          'Differentiate w.r.t. <span class="math">m</span>: <span class="math">x − 2mx² = 0 ⇒ m = 1/(2x)</span>.',
-          'Substitute back: <span class="math">y = 1/2 − x² − 1/4 = 1/4 − x² ⇒ 4y = 1 − 4x²</span>.'
-        ]
-      },
-      {
-        id: 16, module: 'M2', source: 'lecture',
-        text: 'Given <span class="math">∫<sub>0</sub><sup>1</sup> x<sup>m</sup> dx = 1/(m+1)</span> (<span class="math">m &gt; −1</span>), use differentiation under the integral sign to find <span class="math">∫<sub>0</sub><sup>1</sup> x<sup>m</sup> ln x dx</span>.',
-        options: [
-          '<span class="math">1/(m+1)²</span>',
-          '<span class="math">−1/(m+1)²</span>',
-          '<span class="math">−ln(m+1)</span>',
-          '<span class="math">1/(m+1)</span>'
-        ],
-        correct: 1,
-        feedback: 'Differentiating both sides with respect to m gives ∫₀¹ xᵐ ln(x) dx = d/dm[(m+1)⁻¹] = −1/(m+1)².',
-        steps: [
-          'Apply <span class="math">d/dm</span> to both sides of <span class="math">∫<sub>0</sub><sup>1</sup> x<sup>m</sup> dx = (m+1)⁻¹</span>.',
-          'LHS: <span class="math">∫<sub>0</sub><sup>1</sup> x<sup>m</sup> ln x dx</span>.',
-          'RHS: <span class="math">−(m+1)⁻² = −1/(m+1)²</span>.'
-        ]
-      },
-      {
-        id: 17, module: 'M2', source: 'lecture',
-        text: 'Given <span class="math">∫<sub>0</sub><sup>∞</sup> e<sup>−ax</sup> sin(bx) dx = b/(a² + b²)</span> (<span class="math">a &gt; 0</span>), find <span class="math">∫<sub>0</sub><sup>∞</sup> x e<sup>−ax</sup> sin(bx) dx</span>.',
-        options: [
-          '<span class="math">2ab / (a² + b²)²</span>',
-          '<span class="math">−2ab / (a² + b²)²</span>',
-          '<span class="math">(a² − b²) / (a² + b²)²</span>',
-          '<span class="math">b / (a² + b²)²</span>'
-        ],
-        correct: 0,
-        feedback: 'Differentiate w.r.t. a: −∫ x e^(−ax) sin(bx) dx = −2ab/(a²+b²)², so multiply by −1.',
-        steps: [
-          'Differentiate w.r.t. <span class="math">a</span>: <span class="math">−∫<sub>0</sub><sup>∞</sup> x e<sup>−ax</sup> sin(bx) dx = −2ab/(a²+b²)²</span>.',
-          'Multiply by −1: <span class="math">2ab / (a² + b²)²</span>.'
         ]
       },
       {
@@ -909,23 +688,6 @@
           '<span class="math">f<sub>x</sub>(2,3) = 2/2 = 1</span>, <span class="math">f<sub>y</sub>(2,3) = 6/9 = 2/3</span>.',
           'Tangent plane: <span class="math">z − 5 = 1(x − 2) + (2/3)(y − 3)</span>.',
           'Simplify: <span class="math">x + (2/3)y − z = −1</span>.'
-        ]
-      },
-      {
-        id: 23, module: 'M2', source: 'ai',
-        text: 'Find the envelope of the family of circles <span class="math">(x − a)² + y² = 4a</span> where <span class="math">a</span> is the parameter.',
-        options: [
-          '<span class="math">y² = 4x + 4</span>',
-          '<span class="math">y² = 4x</span>',
-          '<span class="math">x² + y² = 4</span>',
-          '<span class="math">y² = 2x + 4</span>'
-        ],
-        correct: 0,
-        feedback: '∂F/∂a = −2(x−a) − 4 = 0 ⇒ a = x + 2. Substituting back gives (−2)² + y² = 4(x+2) ⇒ y² = 4x + 4.',
-        steps: [
-          'Let <span class="math">F(x,y,a) = (x − a)² + y² − 4a = 0</span>.',
-          '<span class="math">∂F/∂a = −2(x − a) − 4 = 0 ⇒ a = x + 2</span>.',
-          'Substitute <span class="math">a = x + 2</span>: <span class="math">4 + y² = 4x + 8 ⇒ y² = 4x + 4</span>.'
         ]
       },
       {
@@ -1131,7 +893,7 @@
         ]
       },
 
-      // ==================== M4 (10 Qs: 6 lecture, 2 bank, 2 ai) ====================
+      // ==================== M4 (6 Qs: 3 lecture, 2 bank, 1 ai) ====================
       {
         id: 36, module: 'M4', source: 'lecture',
         text: 'Evaluate <span class="math">∭<sub>B</sub> 8xyz dV</span> over the box <span class="math">B = [2, 3] × [1, 2] × [0, 1]</span>.',
@@ -1164,39 +926,6 @@
         ]
       },
       {
-        id: 38, module: 'M4', source: 'lecture',
-        text: 'Evaluate <span class="math">∭<sub>E</sub> 16z dV</span> over the upper hemisphere <span class="math">x² + y² + z² ≤ 1, z ≥ 0</span> in spherical coordinates.',
-        options: [
-          '<span class="math">2π</span>',
-          '<span class="math">4π</span>',
-          '<span class="math">8π</span>',
-          '<span class="math">16π</span>'
-        ],
-        correct: 1,
-        feedback: '16 × (2π) × (1/4) × (1/2) = 4π.',
-        steps: [
-          '<span class="math">16 (∫<sub>0</sub><sup>2π</sup> dθ)(∫<sub>0</sub><sup>1</sup> ρ³ dρ)(∫<sub>0</sub><sup>π/2</sup> sin φ cos φ dφ)</span>.',
-          '<span class="math">= 16(2π)(1/4)(1/2) = 4π</span>.'
-        ]
-      },
-      {
-        id: 39, module: 'M4', source: 'lecture',
-        text: 'Convert <span class="math">∫<sub>0</sub><sup>3</sup> ∫<sub>0</sub><sup>√(9−y²)</sup> ∫<sub>√(x²+y²)</sub><sup>√(18−x²−y²)</sup> (x² + y² + z²) dz dx dy</span> to spherical coordinates.',
-        options: [
-          '<span class="math">∫<sub>0</sub><sup>π/4</sup> ∫<sub>0</sub><sup>π/2</sup> ∫<sub>0</sub><sup>3√2</sup> ρ⁴ sin φ dρ dθ dφ</span>',
-          '<span class="math">∫<sub>0</sub><sup>π/2</sup> ∫<sub>0</sub><sup>π/2</sup> ∫<sub>0</sub><sup>3√2</sup> ρ⁴ sin φ dρ dθ dφ</span>',
-          '<span class="math">∫<sub>0</sub><sup>π/4</sup> ∫<sub>0</sub><sup>2π</sup> ∫<sub>0</sub><sup>3√2</sup> ρ³ sin φ dρ dθ dφ</span>',
-          '<span class="math">∫<sub>0</sub><sup>π/4</sup> ∫<sub>0</sub><sup>π/2</sup> ∫<sub>0</sub><sup>3</sup> ρ⁴ sin φ dρ dθ dφ</span>'
-        ],
-        correct: 0,
-        feedback: 'Cone gives 0 ≤ φ ≤ π/4, first quadrant gives 0 ≤ θ ≤ π/2, sphere radius is √18 = 3√2, integrand is ρ²·ρ² = ρ⁴.',
-        steps: [
-          'Sphere: <span class="math">ρ = √18 = 3√2</span>. Cone: <span class="math">φ = π/4</span>.',
-          'First quadrant: <span class="math">0 ≤ θ ≤ π/2</span>.',
-          'Integrand: <span class="math">ρ² · ρ² sin φ = ρ⁴ sin φ</span>.'
-        ]
-      },
-      {
         id: 40, module: 'M4', source: 'lecture',
         text: 'In cylindrical coordinates (<span class="math">dV = r dz dr dθ</span>), evaluate <span class="math">∭<sub>E</sub> y dV</span> between <span class="math">r = 1</span>, <span class="math">r = 2</span>, and <span class="math">0 ≤ z ≤ x + 2</span>.',
         options: [
@@ -1210,22 +939,6 @@
         steps: [
           'Integrate <span class="math">z</span>: <span class="math">r² sin θ (r cos θ + 2)</span>.',
           'Both <span class="math">sin θ cos θ</span> and <span class="math">sin θ</span> integrate to <span class="math">0</span> over <span class="math">[0, 2π]</span>.'
-        ]
-      },
-      {
-        id: 41, module: 'M4', source: 'lecture',
-        text: 'Find the mass of a uniform planar lamina (constant density <span class="math">k</span>) bounded by <span class="math">y = x²</span> and <span class="math">y = x</span>.',
-        options: [
-          '<span class="math">k/2</span>',
-          '<span class="math">k/3</span>',
-          '<span class="math">k/6</span>',
-          '<span class="math">k/12</span>'
-        ],
-        correct: 2,
-        feedback: 'M = k ∫₀¹ (x − x²) dx = k(1/2 − 1/3) = k/6.',
-        steps: [
-          'Intersections: <span class="math">x = 0, 1</span>.',
-          '<span class="math">M = k ∫<sub>0</sub><sup>1</sup> (x − x²) dx = k/6</span>.'
         ]
       },
       {
@@ -1273,23 +986,6 @@
         steps: [
           'Limits: <span class="math">0 ≤ θ ≤ 2π, 0 ≤ r ≤ 3, r² ≤ z ≤ 9</span>.',
           '<span class="math">V = 2π ∫<sub>0</sub><sup>3</sup> (9r − r³) dr = 2π [9r²/2 − r⁴/4]<sub>0</sub><sup>3</sup> = 81π/2</span>.'
-        ]
-      },
-      {
-        id: 45, module: 'M4', source: 'ai',
-        text: 'Evaluate <span class="math">∭<sub>E</sub> √(x² + y² + z²) dV</span> inside the sphere <span class="math">x² + y² + z² = 4</span>.',
-        options: [
-          '<span class="math">16π</span>',
-          '<span class="math">8π</span>',
-          '<span class="math">32π/3</span>',
-          '<span class="math">4π</span>'
-        ],
-        correct: 0,
-        feedback: 'In spherical coordinates: (2π)(2) ∫₀² ρ³ dρ = 4π × (16/4) = 16π.',
-        steps: [
-          'Integrand × <span class="math">dV</span> = <span class="math">ρ · ρ² sin φ dρ dφ dθ = ρ³ sin φ dρ dφ dθ</span>.',
-          'Solid angle: <span class="math">∫<sub>0</sub><sup>2π</sup> dθ ∫<sub>0</sub><sup>π</sup> sin φ dφ = 4π</span>.',
-          'Radial: <span class="math">∫<sub>0</sub><sup>2</sup> ρ³ dρ = 16/4 = 4</span>. Total = <span class="math">16π</span>.'
         ]
       },
 
